@@ -1,0 +1,10 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+sample.db
+restore_temp.db
+activity.log
+backups/*.db
+backups/*.json
