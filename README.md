@@ -64,7 +64,7 @@ git clone https://github.com/setika03/Backup-Disaster-recovery-system
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd backup-disaster-recovery-system
+cd Backup-Disaster-recovery-system
 ```
 
 ### 3. Install Dependencies
