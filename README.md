@@ -34,10 +34,11 @@ The main objective of this project is to demonstrate the importance of data prot
 | SHA-256 | Backup integrity verification |
 | GitHub | Source code management |
 
+
 ## Project Structure
 
 ```text
-backup-disaster-recovery-system/
+Backup-Disaster-recovery-system/
 │
 ├── app.py
 ├── README.md
@@ -52,6 +53,7 @@ backup-disaster-recovery-system/
 ```
 
 **Note:** The database, generated backup files, and activity logs are created locally when the application runs. These runtime files are excluded from the GitHub repository.
+
 
 ## Installation and Setup
 
